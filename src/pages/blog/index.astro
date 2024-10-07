@@ -23,6 +23,7 @@ const posts = (await getCollection('blog')).sort(
 								title={post.data.title}
 								content={post.data.description}
 								img={post.data.heroImage}
+								price={'pppp'+post.data.price}
 								href={`/blog/${post.slug}/`}
 							>
 								<FormattedDate

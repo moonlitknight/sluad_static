@@ -1,14 +1,15 @@
 ---
-title: "JavaScript:Crea tu portafolio con astro"
-description: "Funciones y Comprendiendo Variables, soy el post más nuevo"
-pubDate: 'Apr 26 2024'
-heroImage: "../img/paisaje.jpg"
+title: "Multiple companies"
+description: "Suitable for accountants who wish to maintain the accounts of multiple client companies."
+pubDate: 'Apr 14 2024'
+updatedDate: 'Apr 24 2024'
+heroImage: "../img/manypeople.webp"
+price: "20eur per company (min 5)"
 ---
 
+## JavaScript: Explorando Funciones y Comprendiendo Variables
 
-
-
-![javascript image](/img/monachina.jpg)
+![javascript image](/img/monachina2.jpg)
 
 En esta segunda entrega de nuestra guía práctica de JavaScript, nos sumergiremos en el fascinante mundo de las funciones y exploraremos las sutilezas entre `var`, `let` y `const`. Prepárate para desentrañar estos conceptos cruciales en tu viaje por el desarrollo web.
 
@@ -59,7 +60,6 @@ saludar("Ana");
 // Salida: ¡Hola, Ana!
 ```
 
-
 #### Arrow Functions
 
 ```javascript
@@ -71,9 +71,7 @@ let producto = multiplicar(4, 6);
 
 Las funciones de flecha (`arrow functions`) son una forma más concisa de escribir funciones.
 
-### Variables: var, let y const
-
-![javascript image](/img/monachina.jpg)
+## Variables: var, let y const
 
 ### `var`
 

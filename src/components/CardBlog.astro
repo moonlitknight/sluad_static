@@ -1,10 +1,10 @@
 ---
 import FormattedDate from './FormattedDate.astro';
-const { title, img, content, href } = Astro.props;
+const { title, img, content, href, price } = Astro.props;
 ---
 <a
 	href={href}
-	class="card__parent group block rounded-[22px] max-w-[32.8rem] h-[26.6rem] overflow-hidden hover:shadow-lg"
+	class="card__parent group block rounded-[22px] max-w-[32.8rem] h-[36.6rem] overflow-hidden hover:shadow-lg"
 >
 	<div class="w-full h-[14rem] overflow-hidden">
 		<img
@@ -20,11 +20,15 @@ const { title, img, content, href } = Astro.props;
 			{title}
 		</h2>
 		<p
-			class="whitespace-nowrap overflow-hidden overflow-ellipsis mt-2 text-[1.3rem] text-white"
+			class="whitespace-wrap   mt-2 text-[1.3rem] text-white"
 		>
-			{content}
+		{content}
 		</p>
-		<slot name="date" />
+		<p
+			class="whitespace-wrap   mt-2 text-[2rem] text-white"
+		>
+		{price}
+		</p>
 	</div>
 </a>
 
