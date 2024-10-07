@@ -1,15 +1,15 @@
 ---
 import Title from './atoms/Title.astro';
 import { getPortafolioData} from "../components/data/portfolioData.js"
-import Card from './card-portfolio/CardPortfolio.astro';
+import Card from './card-portfolio/CardFeature.astro';
 ---
 
 <section
-	id="portafolio"
+	id="features"
 	class="flex flex-col w-full  justify-center items-center h-auto min-h-[100dvh]  "
 >
 	<div class="portfolio__container">
-		<Title contenido="Portafolio" />
+		<Title contenido="Features" />
 		<div class="portfolio__elements">
 			{getPortafolioData.map((props) => <Card {...props} />)}
 		</div>
@@ -27,7 +27,6 @@ import Card from './card-portfolio/CardPortfolio.astro';
 </style>
 
 <script>
-	import { getIMGAverageColor } from '../utils/average-img-color/average-img-color';
 
 	const $cards = document.querySelectorAll('.card__portfolio');
 	$cards.forEach((card) => {
@@ -37,11 +36,6 @@ import Card from './card-portfolio/CardPortfolio.astro';
 		const $img = card.querySelector('img');
 		if (!$img || !$container) return;
 
-		const setBg = () => {
-			const [rbgString] = getIMGAverageColor($img, 0.7);
-			$container.style.background = rbgString;
-		};
 		setBg();
-		$img.onload = setBg;
 	});
 </script>
