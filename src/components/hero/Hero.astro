@@ -14,12 +14,68 @@ import Boton from '../atoms/Boton.astro';
 			</p>
 			<Boton href="#" texto="Get started for free today"/>
 		</div>
-    <img
-		class="hero__img"
-		src="/img/robotdesk.webp"
-		alt="SLU.ad "
-		width="384"
-    	height="384"
-	/>
+    <a href="https://chatgpt.com/g/g-d8iVx6Nw9-andorra-aicountant" target="_blank">
+      <img
+		  class="hero__img"
+		  src="/img/robotdesk.webp"
+		  alt="SLU.ad "
+		  width="384"
+    	  height="384"
+	    />
+      <div id="newdiv">
+        Click here to ask me anything
+      </div>
+    </a>
 	</div>
 </section>
+
+<style>
+        #newdiv {
+          position: absolute;
+          visibility: hidden;
+            width: 300px;
+            height: 200px;
+            padding-top: 10px;
+            padding-left: 50px;
+            padding-right: 40px;
+            cursor: pointer;
+            Zbackground-color: rgba(0, 255, 0, 0.5); /* A semi-transparent green background */
+            background-image: url('/img/speechbubble.webp');
+            background-size: cover;
+            z-index: 1000; /* Ensure it appears above the image */
+            font-style: italic;
+            font-weight: 600;
+            color: yellow;
+            font-size: 28px;
+        }
+</style>
+
+	    <script>
+        function updateDivPosition() {
+            const heroImg = document.querySelector('.hero__img');
+            const newDiv = document.getElementById('newdiv');
+
+            if (heroImg) {
+                // Get the position of the image relative to the viewport
+                const imgRect = heroImg.getBoundingClientRect();
+
+                // Calculate the position for the newdiv (150px from the image's top-left corner)
+                const topPosition = window.scrollY + imgRect.top + -50;
+                const leftPosition = window.scrollX + imgRect.left + 250;
+
+                // Set the position of newdiv
+                newDiv.style.top = `${topPosition}px`;
+              newDiv.style.left = `${leftPosition}px`;
+              newDiv.style.visibility = 'visible';
+            }
+        }
+
+        // Update the position initially
+        setTimeout(updateDivPosition, 3000);
+
+        // Add an event listener to update the position when the window is scrolled or resized
+        window.addEventListener('scroll', updateDivPosition);
+        window.addEventListener('resize', updateDivPosition);
+    </script>
+
+
