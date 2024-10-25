@@ -5,7 +5,7 @@
   "scripts": {
     "dev": " astro dev --host 0.0.0.0 --port 8341 ",
     "start": " astro dev --host 0.0.0.0 --port 8341 ",
-    "build": "astro build",
+    "build": "astro build && cd dist && tar zcf /tmp/staticsitedist.tar.gz . ",
     "preview": "astro preview",
     "astro": "astro"
   },

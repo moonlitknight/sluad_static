@@ -3,7 +3,7 @@ title: "Standard"
 description: "Suitable for all businesses. All features enabled and no restrictions on size."
 pubDate: 'Apr 26 2024'
 heroImage: "../img/twopeople.jpg"
-price: "40eur per month "
+price: "60eur per month "
 ---
 
 

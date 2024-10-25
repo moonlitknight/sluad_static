@@ -1,5 +1,6 @@
 ---
 import './hero.css';
+import './hero.css';
 import Boton from '../atoms/Boton.astro';
 ---
 
@@ -12,7 +13,7 @@ import Boton from '../atoms/Boton.astro';
 			The most cost effective way for small Andorran businesses to manage their statutory accounts using 
 			<span style="color:yellow">AI powered accounting</span>.
 			</p>
-			<Boton href="#" texto="Get started for free today"/>
+			<Boton href="#" texto="Get started for free today (well ... soon  )"/>
 		</div>
     <a href="https://chatgpt.com/g/g-d8iVx6Nw9-andorra-aicountant" target="_blank">
       <img
@@ -22,7 +23,7 @@ import Boton from '../atoms/Boton.astro';
 		  width="384"
     	  height="384"
 	    />
-      <div id="newdiv">
+      <div id="bubblediv">
         Click here to ask me anything
       </div>
     </a>
@@ -30,52 +31,26 @@ import Boton from '../atoms/Boton.astro';
 </section>
 
 <style>
-        #newdiv {
+        #bubblediv {
           position: absolute;
           visibility: hidden;
-            width: 300px;
-            height: 200px;
-            padding-top: 10px;
-            padding-left: 50px;
-            padding-right: 40px;
+          background-size: contain;
+          z-index: 10;
+          height: 170px;
+          width: 260px;
+            padding-top: 12px;
+            padding-left: 25px;
+            padding-right: 25px;
             cursor: pointer;
             Zbackground-color: rgba(0, 255, 0, 0.5); /* A semi-transparent green background */
             background-image: url('/img/speechbubble.webp');
             background-size: cover;
-            z-index: 1000; /* Ensure it appears above the image */
             font-style: italic;
             font-weight: 600;
+            font-size: 24px;
             color: yellow;
-            font-size: 28px;
         }
 </style>
 
-	    <script>
-        function updateDivPosition() {
-            const heroImg = document.querySelector('.hero__img');
-            const newDiv = document.getElementById('newdiv');
-
-            if (heroImg) {
-                // Get the position of the image relative to the viewport
-                const imgRect = heroImg.getBoundingClientRect();
-
-                // Calculate the position for the newdiv (150px from the image's top-left corner)
-                const topPosition = window.scrollY + imgRect.top + -50;
-                const leftPosition = window.scrollX + imgRect.left + 50;
-
-                // Set the position of newdiv
-                newDiv.style.top = `${topPosition}px`;
-              newDiv.style.left = `${leftPosition}px`;
-              newDiv.style.visibility = 'visible';
-            }
-        }
-
-        // Update the position initially
-        setTimeout(updateDivPosition, 3000);
-
-        // Add an event listener to update the position when the window is scrolled or resized
-        window.addEventListener('scroll', updateDivPosition);
-        window.addEventListener('resize', updateDivPosition);
-    </script>
-
+<script is:inline src="/js/helpers.js" />
 

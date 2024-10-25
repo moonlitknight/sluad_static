@@ -4,7 +4,7 @@ description: "Suitable for accountants who wish to maintain the accounts of mult
 pubDate: 'Apr 14 2024'
 updatedDate: 'Apr 24 2024'
 heroImage: "../img/manypeople.webp"
-price: "20eur per company (min 5)"
+price: "30eur per company (min 5)"
 ---
 
 ## JavaScript: Explorando Funciones y Comprendiendo Variables
