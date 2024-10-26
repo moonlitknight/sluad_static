@@ -1,6 +1,6 @@
 ---
 import Title from './atoms/Title.astro';
-import { getPortafolioData} from "../components/data/portfolioData.js"
+import { getFeatureData} from "../components/data/featureData.js"
 import Card from './card-portfolio/CardFeature.astro';
 ---
 
@@ -11,7 +11,7 @@ import Card from './card-portfolio/CardFeature.astro';
 	<div class="portfolio__container">
 		<Title contenido="Features" />
 		<div class="portfolio__elements">
-			{getPortafolioData.map((props) => <Card {...props} />)}
+			{getFeatureData.map((props) => <Card {...props} />)}
 		</div>
 	</div>
 </section>

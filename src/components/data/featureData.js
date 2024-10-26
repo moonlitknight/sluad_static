@@ -15,7 +15,7 @@
  * @SofiDev Esto es JSDOC, si consideras que puede ser complicado solo borralo, es un comentario, no afectará en nada
  * @type {PortafolioData[]}
  */
-export const portafolioData = [
+export const featureData = [
 	{
 		imgSrc: 'https://dt2sdf0db8zob.cloudfront.net/wp-content/uploads/2021/06/copy-of-the-6-best-restaurant-website-templates-1.png',
 		title: 'Andorran Tax Compliance Made Simple',
@@ -42,7 +42,7 @@ export const portafolioData = [
 		title: 'AI-Driven Bookkeeping Assistance',
 		skills: ['React', 'CSS'],
 		descripcion:
-			'SLU.ad comes with an integrated AI powered by ChatGPT, specifically trained on Andorran tax and company law. Get instant answers to complex accounting questions, personalized to your business situation and transactions.',
+			'SLU.ad comes with an integrated AI powered by OpenAI, specifically trained on Andorran tax and company law. Get instant answers to complex accounting questions, personalized to your business situation and transactions.',
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-left',
@@ -59,10 +59,10 @@ export const portafolioData = [
 	},
 	{
 		imgSrc: 'https://i0.wp.com/themes.svn.wordpress.org/cafe-cafeteria/1.5.3/screenshot.png',
-		title: 'Take Control ',
+		title: 'API to build your own integrations ',
 		skills: ['React', 'CSS'],
 		descripcion:
-			'SLU.ad empowers you to manage your company accounts with ease and confidence. No more relying on thirdparties or being locked in because it\'s too hard to move. With SLU.ad, you’re in full control of your financial records, enjoying the freedom to manage your accounts on your own terms.',
+			'SLU.ad exposes all of its features via a REST API. A great example of how this can be used is to integrate your existing invoicing mechanism by posting invoices directly into SLU.ad',
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-left',
@@ -94,7 +94,7 @@ const skillIcons = {
  * @description Se mapea el portafolioData para que tenga los iconos de las habilidades
  * 	Puedes ver Array.map en https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
  */
-export const getPortafolioData = portafolioData.map((item) => {
+export const getFeatureData = featureData.map((item) => {
 	return {
 		// Se coloca todo el contenido previo del item
 		...item,
