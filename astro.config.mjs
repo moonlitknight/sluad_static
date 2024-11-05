@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import tailwind from '@astrojs/tailwind';
+import astroI18next from "astro-i18next";
 
 import sitemap from "@astrojs/sitemap";
 
@@ -9,5 +10,5 @@ export default defineConfig({
   devToolbar: {
     enabled: false
   },
-  integrations: [react(), tailwind(), sitemap()]
+  integrations: [astroI18next(), react(), tailwind(), sitemap()]
 });

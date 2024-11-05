@@ -6,4 +6,4 @@ heroImage: "../img/monachina2.jpg"
 price: "Free!!!"
 ---
 
-## JavaScript: Explorando Funciones y Comprendiendo Variables
+Content body from starter,md en

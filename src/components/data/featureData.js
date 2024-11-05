@@ -62,7 +62,7 @@ export const featureData = [
 		title: 'API to build your own integrations ',
 		skills: ['React', 'CSS'],
 		descripcion:
-			'SLU.ad exposes all of its features via a REST API. A great example of how this can be used is to integrate your existing invoicing mechanism by posting invoices directly into SLU.ad',
+			'SLU.ad exposes all of its features via a REST API. A great example of how this can be used is to integrate your existing invoicing mechanism by posting invoices directly into SLU.ad.',
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-left',
