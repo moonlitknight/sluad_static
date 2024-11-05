@@ -1,14 +1,17 @@
 ---
-import About from '../components/About/About.astro';
-import AboutLisa from '../components/About/AboutLisa.astro';
-import Pricing from '../components/Pricing.astro';
-import { mainMenu } from '../components/data/menuData';
-import Footer from '../components/Footer/Footer.astro';
-import Header from '../components/header/Header.astro';
-import Hero from '../components/hero/Hero.astro';
-import Features from '../components/Features.astro';
-import Skills from '../components/skills/Skills.astro';
-import Layout from '../layouts/Layout.astro';
+import { changeLanguage } from "i18next";
+import About from "../components/About/About.astro";
+import AboutLisa from "../components/About/AboutLisa.astro";
+import Pricing from "../components/Pricing.astro";
+import { mainMenu } from "../components/data/menuData";
+import Footer from "../components/Footer/Footer.astro";
+import Header from "../components/header/Header.astro";
+import Hero from "../components/hero/Hero.astro";
+import Features from "../components/Features.astro";
+import Skills from "../components/skills/Skills.astro";
+import Layout from "../layouts/Layout.astro";
+
+changeLanguage("en");
 ---
 
 <Layout title="AI augmented accounting software for small Andorran business">

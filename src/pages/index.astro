@@ -1,17 +1,18 @@
 ---
-
-import About from '../components/About/About.astro';
-import Pricing from '../components/Pricing.astro';
-import { mainMenu } from '../components/data/menuData';
-import Footer from '../components/Footer/Footer.astro';
-import Header from '../components/header/Header.astro';
-import Hero from '../components/hero/Hero.astro';
-import Features from '../components/Features.astro';
-import Skills from '../components/skills/Skills.astro';
-import Layout from '../layouts/Layout.astro';
+import About from "../components/About/About.astro";
+import Pricing from "../components/Pricing.astro";
+import { mainMenu } from "../components/data/menuData";
+import Footer from "../components/Footer/Footer.astro";
+import Header from "../components/header/Header.astro";
+import Hero from "../components/hero/Hero.astro";
+import Features from "../components/Features.astro";
+import Skills from "../components/skills/Skills.astro";
+import Layout from "../layouts/Layout.astro";
 // src/pages/index.astro
-import  { t } from "i18next";
+import { t, changeLanguage } from "i18next";
 import { Trans, HeadHrefLangs } from "astro-i18next/components";
+
+changeLanguage("en");
 ---
 
 <div id="vert-padding" style="height: 10rem; color:yellow; font-size: 4em;">ddddd {t("site.title")}</div>
