@@ -1,0 +1,35 @@
+# my notes on i18n including collections
+
+
+## i18n working
+I used https://github.com/yassinedoghri/astro-i18next and it worked.
+I needed to manually install i18next and i18next-fs-backend and it worked.
+
+Key is I need to run ` npx astro-i18next generate` which generates the files in the subdirs for each locaale path.
+
+The `{t("key")}` is all I need. I'll use the Component for the hero text with the yellow highlight
+
+## workflow
+- the sheet at https://docs.google.com/spreadsheets/d/1VqWksxtuFh8jcEX821c1WmGPZJpmE_oWkg3zBClsWrg/edit?gid=7#gid=7 translates to fr/es/ca
+- add translations to the worksheet tab
+- select a column from the tab "cnpwa/angular-translate"
+- paste it into `public/locales/fr/translation.json`
+- tidy up line 1 and extraneous lines
+- run `npx astro-i18next generate`
+- run `pnpm run dev`
+
+
+
+## i18n abandoned
+I was expecting something magic, but no.
+
+The code in Pricing.astro which fetches the content, seems to retrieve all files in all subdirs and not only the top level.
+So it fetches both the en and fr versions
+
+
+
+```
+$translateProvider.translations('fr', {
+"notes" : "Voir l'onglet notes ci-dessous pour des conseils",
+"l-send" : "Envoyer",
+```

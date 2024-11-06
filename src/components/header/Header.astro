@@ -1,12 +1,18 @@
 ---
+import i18next, { t } from "i18next";
+import  MyLanguageSelector  from "../MyLanguageSelector.astro";
 import './header.css';
-const { origin } = Astro.props;
+const {  origin } = Astro.props;
 import Logo from '../Logo.astro';
+console.log('i18n langs',i18next.languages, i18next.language);
 ---
 
 <header class="header">
 	<div class="header__container">
 		<Logo name="SLU.ad"/>
+		<MyLanguageSelector
+  		class="my-select-class"
+		/>
 		<nav class="links"   tabindex="0.1">
 			<button class="menu__btn" >Menú</button>
 			<ul class="header__list">
@@ -21,7 +27,7 @@ import Logo from '../Logo.astro';
 										width="20"
 										height="20"
 									/>
-									{data.content}
+									{t(data.content)}
 								</span>
 							</a>
 						</li>

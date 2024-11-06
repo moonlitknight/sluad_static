@@ -3,7 +3,7 @@ import { changeLanguage } from "i18next";
 import { type CollectionEntry, getCollection } from "astro:content";
 import BlogLayout from "../../layouts/BlogLayout.astro";
 
-changeLanguage("en");
+changeLanguage("ca");
 
 export async function getStaticPaths() {
     const posts = await getCollection("blog");

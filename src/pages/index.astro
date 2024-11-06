@@ -12,15 +12,9 @@ import Layout from "../layouts/Layout.astro";
 import { t, changeLanguage } from "i18next";
 import { Trans, HeadHrefLangs } from "astro-i18next/components";
 
-changeLanguage("en");
+changeLanguage("ca");
 ---
 
-<div id="vert-padding" style="height: 10rem; color:yellow; font-size: 4em;">ddddd {t("site.title")}</div>
- <Trans i18nKey="home.subtitle">
-        This is a <em>more complex</em> string to translate, mixed with <strong
-          >html elements
-        </strong> such as <a href="https://example.com/">a cool link</a>!
-      </Trans>
 <Layout title="AI augmented accounting software for small Andorran business">
 	<Header origin={mainMenu} />
 	<main class="self-center w-full">
