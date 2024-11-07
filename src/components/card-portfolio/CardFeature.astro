@@ -1,4 +1,6 @@
 ---
+
+import { t } from "i18next";
 import './card-portfolio.css';
 const {
 	title,
@@ -8,15 +10,18 @@ const {
 	repoURL,
 	demoURL,
 	averageBrightness,
-} = Astro.props;
+	} = Astro.props;
+	const	titleTrans=t(title);
+	console.log('aaaaaaa', title,'=>', titleTrans)
+const	descTrans=t(descripcion);
 ---
 
 <div class="card__portfolio">
 
 	<div class="my_descripcion__container">
 		<div class="my_descripcion">
-			<h1>{title}</h1>
-			<p>{descripcion}</p>
+			<h1>{titleTrans}</h1>
+			<p>{descTrans}</p>
 
 
 

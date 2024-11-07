@@ -1,8 +1,13 @@
 ---
+
+import { t } from "i18next";
 import FormattedDate from './FormattedDate.astro';
-const { title, img, content, href, price } = Astro.props;
+let { title, img, content, href, price } = Astro.props;
+title=t(title);
+content=t(content);
+price=t(price);
 ---
-<a
+<div
 	href={href}
 	class="card__parent group block rounded-[22px] max-w-[32.8rem] h-[36.6rem] overflow-hidden hover:shadow-lg"
 >
@@ -30,7 +35,7 @@ const { title, img, content, href, price } = Astro.props;
 		{price}
 		</p>
 	</div>
-</a>
+</div>
 
 <style>
 	.card__parent:hover .text--hover{

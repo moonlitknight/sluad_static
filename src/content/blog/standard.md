@@ -1,9 +1,9 @@
 ---
-title: "Standard"
-description: "Suitable for all businesses. All features enabled and no restrictions on size."
-pubDate: 'Apr 26 2024'
+title: "t_p2"
+description: "b_d2"
+pubDate: 'Apr 02 2024'
+price: "b_p2"
 heroImage: "../img/twopeople.jpg"
-price: "60eur per month "
 ---
 
 

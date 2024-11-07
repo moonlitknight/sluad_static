@@ -2,6 +2,7 @@
 import Title from './atoms/Title.astro';
 import { getFeatureData} from "../components/data/featureData.js"
 import Card from './card-portfolio/CardFeature.astro';
+import { t } from "i18next";
 ---
 
 <section
@@ -9,7 +10,7 @@ import Card from './card-portfolio/CardFeature.astro';
 	class="flex flex-col w-full  justify-center items-center h-auto min-h-[100dvh]  "
 >
 	<div class="portfolio__container">
-		<Title contenido="Features" />
+		<Title contenido={t("l_features")} />
 		<div class="portfolio__elements">
 			{getFeatureData.map((props) => <Card {...props} />)}
 		</div>

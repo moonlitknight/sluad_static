@@ -1,9 +1,9 @@
 ---
-title: "Free Starter"
-description: "Suitable for small business or your first year of trading. All features are enabled. Annual turnover limited to 40,000 eur."
-pubDate: 'Apr 30 2024'
+title: "t_p1"
+description: "b_d1"
+pubDate: 'Apr 03 2024'
 heroImage: "../img/monachina2.jpg"
-price: "Free!!!"
+price: "b_p1"
 ---
 
 Content body from starter,md en
