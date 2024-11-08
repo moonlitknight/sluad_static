@@ -3,9 +3,9 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": " astro dev --host 0.0.0.0 --port 8341 ",
+    "dev": " npx astro-i18next generate && astro dev --host 0.0.0.0 --port 8341 ",
     "start": " astro dev --host 0.0.0.0 --port 8341 ",
-    "build": "astro build && cd dist && tar zcf /tmp/staticsitedist.tar.gz . ",
+    "build": "npx astro-i18next generate && astro build && cd dist && tar zcf /tmp/staticsitedist.tar.gz . ",
     "preview": "astro preview",
     "astro": "astro"
   },
