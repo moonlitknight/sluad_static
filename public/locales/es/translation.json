@@ -45,5 +45,6 @@
 "s_syncdone" : "Sincronización completa",
 "l_ndeleted" : "Nota eliminada",
 "l_undo" : "Deshacer",
-"l_fdeleted" : "Carpeta eliminada"
+"l_fdeleted" : "Carpeta eliminada",
+"l_login" : "Acceso"
 }

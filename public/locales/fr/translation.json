@@ -46,5 +46,6 @@
 "l_ndeleted" : "Remarque supprimée",
 "l_undo" : "Défaire",
 "l_fdeleted" : "Dossier supprimé",
-"l_nmoved" : "Note déplacée"
+"l_nmoved" : "Note déplacée",
+"l_login" : "Se connecter"
 }

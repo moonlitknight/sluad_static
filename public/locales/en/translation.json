@@ -24,7 +24,7 @@
 "b_fd5" : "SLU.ad exposes all of its features via a REST API. A great example of how this can be used is to integrate your existing invoicing mechanism by posting invoices directly into SLU.ad.",
 "b_fd6" : "Designed with simplicity in mind, SLU.ad’s intuitive interface makes bookkeeping a breeze. Whether you're a seasoned accountant or a small business owner, managing your accounts has never been easier. Your personal AIcountant is always on hand to provide support.'",
 "t_lisa" : "The personal touch",
-"b_lisa" : "With SLU.ad, we aim to allow you to transact digitally with Andorran government departments wherever possible. However, we recognise that these departments are sometimes easier to deal with in person. This is why we are delighted to be partnering with one of the premier gestors in the country, Lisa Anne Fowler of L.A. Administraciò. Lisa is available to assist and represent you whenever you get the dreaded 'you need to make an appointment'.",
+"b_lisa" : "With SLU.ad, we aim to allow you to transact digitally with Andorran government departments wherever possible. However, we recognise that these departments are sometimes easier to deal with in person. This is why we are delighted to be partnering with one of the premier gestors in the country, Lisa Anne Fowler of L.A. Administraciò. Lisa is available to assist and represent you whenever you get the dreaded 'you need to make an appointment'.<br/>You can contact Lisa directly at ",
 "t_pricing" : "Pricing options",
 "t_p1" : "Free Starter",
 "b_d1" : "Suitable for small business or your first year of trading. All features are enabled. Annual turnover limited to 40,000 eur.",
@@ -37,7 +37,16 @@
 "b_p3" : "30eur per company (minimum 5)",
 "l_getstarted" : "Get started",
 "l_getstartedsoon" : "Get started for free today (well ... soon )",
-"l_ama" : "Click here to ask me anything."
-
-
+"l_ama" : "Click here to ask me anything.",
+"b_start" : "Start",
+"s_initsync" : "Fetching all notes. Do not close this window.",
+"l_notetext" : "Enter the body of your note",
+"s_defaultsync" : "Synchronising with Google Drive",
+"s_syncdone" : "Synchronisation complete",
+"l_ndeleted" : "Note deleted",
+"l_undo" : "Undo",
+"l_fdeleted" : "Folder deleted",
+"l_nmoved" : "Note moved",
+"l_home" : "Home",
+"l_login" : "Login"
 }
