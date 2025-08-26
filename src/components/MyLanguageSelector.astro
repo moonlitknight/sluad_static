@@ -10,14 +10,13 @@ const currentLang = i18next.language;
 
 ---
 
-		<nav class="links"   tabindex="0.1">
-			<button class="menu__btn" >Menú</button>
+		<nav id="language_list" class="links"   tabindex="0.1">
 			<ul class="header__list" style="gap:0.5em">
 				{
 					langs.map((lang) => (
 						<li>
 							<a class="menu__link" href={`/${lang==="ca"?"":lang}`}>
-								<span class="icon__container"  style={` font-size:0.6em ; font-weight: ${lang === currentLang ? "800" : "200"}`}>
+								<span class="icon__container"  style={`  font-weight: ${lang === currentLang ? "800" : "200"}`}>
 									{lang}
 								</span>
 							</a>
@@ -27,4 +26,26 @@ const currentLang = i18next.language;
 			</ul>
 		</nav>
 	</div>
-
+<style>
+	.icon__container {
+		font-size: 1.2rem;
+	}
+	.links:not(:hover) .header__list {
+		opacity: 1 !important;
+	}
+		#language_list ul {
+			display: flex;
+			flex-direction: row;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+		}
+		#language_list ul li {
+			margin: 0 0.5em;
+		}
+	.icon__container {
+		font-size: 1.5rem;
+	}
+		@media screen and (max-width: 768px) {
+		}
+</style>

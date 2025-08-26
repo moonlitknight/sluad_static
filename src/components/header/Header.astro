@@ -10,9 +10,11 @@ console.log('i18n langs',i18next.languages, i18next.language);
 <header class="header">
 	<div class="header__container">
 		<Logo name="SLU.ad"/>
-		<MyLanguageSelector
-  		class="my-select-class"
-		/>
+		<div class="hide_on_mobile">
+			<MyLanguageSelector
+  			class="my-select-class"
+				/>
+		</div>
 		<nav class="links"   tabindex="0.1">
 			<button class="menu__btn" >Menú</button>
 			<ul class="header__list">

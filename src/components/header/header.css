@@ -76,6 +76,13 @@
 	display: none;
 }
 @media screen and (max-width: 768px) {
+	.hide_on_mobile {
+		display: none;
+	}
+	.display_on_mobile {
+		display: block;
+	}
+
 	.header {
 		padding: 1rem;
 	}
@@ -92,6 +99,7 @@
 	}
 
 	.header .header__list {
+	display: flex;
 		margin-right: 0;
 		z-index: 2;
 		background: #1c0544;
@@ -127,7 +135,8 @@
 		display: block;
 	}
 	.menu__btn {
-		display: flex;
+		/* sds */
+		display: none;
 		justify-content: center;
 		align-items: center;
 		padding: 0.5rem 2rem;

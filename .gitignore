@@ -23,3 +23,6 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 */**/*.local-note.ipynb
+.aider.chat.history.md
+.aider.input.history
+.aider.tags.cache.v4/
