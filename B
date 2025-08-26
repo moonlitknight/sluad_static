@@ -1,5 +1,7 @@
 #!/bin/bash
 echo running build ...
+echo saving dist folder to nogit_dist...
+mv dist nogit_dist
 pnpm run build
 if [ $? -ne 0 ]; then
   echo "Build failed"

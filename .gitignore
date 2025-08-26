@@ -26,3 +26,4 @@ pnpm-debug.log*
 .aider.chat.history.md
 .aider.input.history
 .aider.tags.cache.v4/
+nogit_*
