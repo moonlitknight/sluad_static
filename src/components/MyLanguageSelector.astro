@@ -15,7 +15,7 @@ const currentLang = i18next.language;
 				{
 					langs.map((lang) => (
 						<li>
-							<a class="menu__link" href={`/${lang==="ca"?"":lang}`}>
+							<a class="menu__link" href={`/${lang==="ca"?"":lang+"/"}`}>
 								<span class="icon__container"  style={`  font-weight: ${lang === currentLang ? "800" : "200"}`}>
 									{lang}
 								</span>

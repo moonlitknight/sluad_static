@@ -33,7 +33,7 @@
 
 .header .header__list {
 	display: flex;
-	align-items: center;
+	Zalign-items: center;
 	justify-content: space-evenly;
 	gap: 2rem;
 	margin-right: 4.4rem;
