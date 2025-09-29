@@ -1,9 +1,9 @@
 ---
 import { changeLanguage } from "i18next";
 import { type CollectionEntry, getCollection } from "astro:content";
-import BlogLayout from "../../../layouts/BlogLayout.astro";
+import BlogLayout from "../../../../layouts/BlogLayout.astro";
 
-changeLanguage("c2");
+changeLanguage("fr");
 
 export async function getStaticPaths() {
     const posts = await getCollection("blog");

@@ -1,0 +1,31 @@
+---
+import { changeLanguage } from "i18next";
+import About from "../../../components/About/About.astro";
+import AboutLisa from "../../../components/About/AboutLisa.astro";
+import Pricing from "../../../components/Pricing.astro";
+import { mainMenu } from "../../../components/data/menuData";
+import Footer from "../../../components/Footer/Footer.astro";
+import Header from "../../../components/header/Header.astro";
+import Hero from "../../../components/hero/Hero.astro";
+import Features from "../../../components/Features.astro";
+import Skills from "../../../components/skills/Skills.astro";
+import Layout from "../../../layouts/Layout.astro";
+
+changeLanguage("en");
+---
+
+<Layout title="AI augmented accounting software for small Andorran business">
+	<Header origin={mainMenu} />
+	<main class="self-center w-full">
+		<Hero />
+		<div style=" display:none; height: 10rem; width: 100%;" class="md:bg-pink-500 sm:bg-blue-500 bg-green-300 hidden sm:block" >
+			This div is for me to play with tailwind. it's normally hidden
+		</div>
+		<About />
+		<Features />
+		<AboutLisa />
+		<Pricing />
+		<div id="vert-padding" style="height: 10rem;"></div>
+	</main>
+	<Footer/>
+</Layout>

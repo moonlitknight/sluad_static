@@ -1,7 +1,7 @@
 {
   "name": "primer-blog",
   "type": "module",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "scripts": {
     "dev": " npx astro-i18next generate && astro dev --host 0.0.0.0 --port 8341 ",
     "start": " astro dev --host 0.0.0.0 --port 8341 ",
