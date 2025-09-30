@@ -22,6 +22,7 @@
 	min-height: 7rem;
 	border: 0.03px solid #7c39fd47;
 	flex-wrap: wrap;
+	align-items: center;
 }
 
 
@@ -33,7 +34,7 @@
 
 .header .header__list {
 	display: flex;
-	Zalign-items: center;
+	align-items: center;
 	justify-content: space-evenly;
 	gap: 2rem;
 	margin-right: 4.4rem;
@@ -41,6 +42,7 @@
 
 .header .links {
 	display: flex;
+	align-items: center;
 	gap: 22px;
 	font-size: var(--text-general);
 }
@@ -68,6 +70,10 @@
 
 .header .links a:hover::after {
 	transform: scale(1);
+}
+.hide_on_mobile{
+	display: flex;
+	align-items: center;
 }
 .icons {
 	display: none;
