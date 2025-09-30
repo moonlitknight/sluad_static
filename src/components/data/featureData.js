@@ -18,20 +18,18 @@
 export const featureData = [
 	{
 		imgSrc: 'https://dt2sdf0db8zob.cloudfront.net/wp-content/uploads/2021/06/copy-of-the-6-best-restaurant-website-templates-1.png',
-		title: 'Andorran Tax Compliance Made Simple',
+		title: 't_ft1',
 		skills: ['React', 'StyledComponents'],
-		descripcion:
-			'Stay fully compliant with Andorran tax regulations. SLU.ad automatically generates tax reports and filings in accordance with local laws, ensuring accuracy and peace of mind. Never worry about penalties or missing deadlines again.',
+		descripcion: 'b_fd1',
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-right',
 	},
 	{
 		imgSrc: 'https://fiverr-res.cloudinary.com/images/q_auto,f_auto/gigs/299377097/original/7eb7dcebe244fcf5ad75d92b0969fc116946bd57/create-professional-amd-responsive-wordpress-website.jpg',
-		title: 'Instant Access to Statutory Reports',
+		title: 't_ft2',
+		descripcion: 'b_fd2',
 		skills: ['JavaScript', 'Bootstrap'],
-		descripcion:
-			'Generate all your statutory financial reports in the correct format, on-demand. From balance sheets to income statements, SLU.ad ensures your business meets the legal reporting requirements with ease.',
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-up',
@@ -39,40 +37,36 @@ export const featureData = [
 	},
 	{
 		imgSrc: 'https://i0.wp.com/themes.svn.wordpress.org/cafe-cafeteria/1.5.3/screenshot.png',
-		title: 'AI-Driven Bookkeeping Assistance',
-		skills: ['React', 'CSS'],
-		descripcion:
-			'SLU.ad comes with an integrated AI powered by OpenAI, specifically trained on Andorran tax and company law. Get instant answers to complex accounting questions, personalized to your business situation and transactions.',
+		title: 't_ft3',
+		descripcion: 'b_fd3',
+		skills: ['JavaScript', 'Bootstrap'],
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-left',
 	},
 	{
 		imgSrc: 'https://www.corse.mx/cdn/shop/files/tienda_lenceria-lenceria-hot_sale-ofertas-mexico-lenceria_seyx-encaje-corse_mx-corse_lenceria_1200_x_560_px_13.png?v=1712270274&width=1500',
-		title: 'Cost-Effective Solution',
-		skills: ['React', 'CSS'],
-		descripcion:
-			'Cut down on expensive accounting fees with SLU.ad. Our online platform offers a comprehensive bookkeeping system at a fraction of the cost of traditional "wet" accountants, without compromising on quality or compliance.',
+		title: 't_ft4',
+		descripcion: 'b_fd4',
+		skills: ['JavaScript', 'Bootstrap'],
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-left',
 	},
 	{
 		imgSrc: 'https://i0.wp.com/themes.svn.wordpress.org/cafe-cafeteria/1.5.3/screenshot.png',
-		title: 'API to build your own integrations ',
-		skills: ['React', 'CSS'],
-		descripcion:
-			'SLU.ad exposes all of its features via a REST API. A great example of how this can be used is to integrate your existing invoicing mechanism by posting invoices directly into SLU.ad',
+		title: 't_ft5',
+		descripcion: 'b_fd5',
+		skills: ['JavaScript', 'Bootstrap'],
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-left',
 	},
 	{
 		imgSrc: 'https://dt2sdf0db8zob.cloudfront.net/wp-content/uploads/2021/06/copy-of-the-6-best-restaurant-website-templates-1.png',
-		title: 'Effortless User Interface ',
-		skills: ['React', 'StyledComponents'],
-		descripcion:
-			'Designed with simplicity in mind, SLU.ad’s intuitive interface makes bookkeeping a breeze. Whether you\'re a seasoned accountant or a small business owner, managing your accounts has never been easier. Your personal AIcountant is always on hand to provide support.',
+		title: 't_ft6',
+		descripcion: 'b_fd6',
+		skills: ['JavaScript', 'Bootstrap'],
 		demoURL: '',
 		repoURL: '',
 		anim: 'fade-right',

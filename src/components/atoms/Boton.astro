@@ -14,14 +14,23 @@ const { href, texto } = Astro.props;
 		background: var(--primary);
 		border-radius: 100px;
 		font-size: var(--text-x-large);
-		transition: 0.35s opacity;
+		Ztransition: 0.35s opacity;
 		max-width: max-content;
 		color: var(--primary-90);
+		position: relative;
+		z-index: 100;
 	}
 	.button:hover {
 		opacity: 0.7;
 	}
 	.button:active {
 		opacity: 0.5;
+	}
+	@media screen and (max-width: 768px) {
+		.button {
+		font-size: var(--text-large);
+		font-weight: 700;
+		opacity: 1;
+		}
 	}
 </style>

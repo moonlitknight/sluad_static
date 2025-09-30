@@ -1,0 +1,51 @@
+---
+
+
+// a component to display the available languages with each one being a link
+// the current language is highlighted
+import i18next, { t, changeLanguage } from "i18next";
+
+const langs = i18next.languages;
+const currentLang = i18next.language;
+
+---
+
+		<nav id="language_list" class="links"   tabindex="0.1">
+			<ul class="header__list language_ul" style="gap:0.5em">
+				{
+					langs.map((lang) => (
+						<li>
+							<a class="menu__link" href={`/${lang==="ca"?"":lang+"/"}`}>
+								<span class="icon__container"  style={`  font-weight: ${lang === currentLang ? "800" : "200"}`}>
+									{lang}
+								</span>
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</nav>
+	</div>
+<style>
+	.icon__container {
+		font-size: 1.2rem;
+	}
+	.links:not(:hover) .header__list {
+		opacity: 1 !important;
+	}
+		#language_list ul {
+			display: flex;
+			flex-direction: row;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+		}
+		#language_list ul li {
+			margin: 0 0.5em;
+		}
+	.icon__container {
+		font-size: 1.5rem;
+	}
+		@media screen and (max-width: 768px) {
+		}
+</style>

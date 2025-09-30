@@ -1,0 +1,6 @@
+#!/bin/bash
+# Publish to my server
+TARGET=/usr/app/tmp/sluad
+TARGET=ec2e:/shared/jails/pt_jail/shared/nodeapps/sluad/static-site
+rsync -avz   S dist  $TARGET
+

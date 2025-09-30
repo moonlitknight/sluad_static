@@ -28,3 +28,11 @@ footer {
     font-size: var(--text-large);
 
 }
+@media screen and (max-width: 768px) {
+    footer {
+        background: none;
+    }
+    .footer__link{
+    margin-top: 5rem;
+	}
+}

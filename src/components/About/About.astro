@@ -1,6 +1,7 @@
 ---
 import SocialIcons from '../SocialIcons.astro';
 import Title from '../atoms/Title.astro';
+import { t} from "i18next";
 import "./about.css"
 
 
@@ -10,18 +11,16 @@ import "./about.css"
 	<div class="about__container">
 		<img
 			class="about__img"
-			src="https://www.bpocenter.com.bo/wp-content/uploads/2017/11/10.jpg"
+			src="/img/roboski.png"
 			alt="SLU.ad"
 		/>
 
 		<div class="about__content">
-			<Title margin="1rem" contenido="What do we do?" />
+			<Title margin="1rem" contenido={t("t_whatdowedo")} />
 			<p class="about__text">
-			It's 2024 and AI is changing everything. Most significantly it is democratising skills that were once considered beyond the wit of mere mortals.
-			SLU.ad combines the power of an AI bot, trained on Andorran tax and company law, with the simplicity of an online accounting suite.
-			<br/>
-			<br/>
-			It's like having your own personal accountant, familiar with your business, available 24x7.
+			{t("b_about1")}
+			<br/><br/>
+			{t("b_about2")}
 			</p>
 			<SocialIcons width="0" height="0"/>
 		</div>

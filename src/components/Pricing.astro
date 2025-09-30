@@ -1,18 +1,21 @@
 ---
+
+import { t } from "i18next";
 import Title from "../components/atoms/Title.astro";
 import { getCollection } from 'astro:content';
 import Boton from "./atoms/Boton.astro";
 import FormattedDate from "./FormattedDate.astro";
 import CardBlog from "./CardBlog.astro";
+//const posts = (await getCollection('blog/zn')).sort( this attempt to fetch a subdir of a collection does not work because it's not importing a dir, it's importing something defined in content/config.ts
 const posts = (await getCollection('blog')).sort(
 (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
-
+let body = posts[0].body
 ---
 
 <section id="pricing" class="flex flex-col items-center w-full h-full md:max-w-full  justify-center flex-wrap px-4">
 
-  <Title contenido="Pricing options" margin="2rem"/>
+  <Title contenido={t('t_pricing')}  margin="2rem"/>
   <div class="flex self-center gap-[20px] justify-center min-w-[30rem]  md:max-w-full flex-wrap flex-col md:flex-row">
     {
       posts.slice(0, 3).map((post) => (
@@ -29,6 +32,6 @@ const posts = (await getCollection('blog')).sort(
     }
   </div>
   <div class="flex justify-center m-5 max-w-full px-3">
-    <Boton href="/blog" texto="Get started"/>
+    <Boton href="https://app.slu.ad/app/welcome" texto={t('l_getstarted')}/>
   </div>
 </section>

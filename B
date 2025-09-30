@@ -1,0 +1,27 @@
+#!/bin/bash
+echo running build ...
+echo saving dist folder to nogit_dist...
+mv dist nogit_dist
+pnpm run build
+if [ $? -ne 0 ]; then
+  echo "Build failed"
+  exit 1
+fi
+echo "Build succeeded"
+echo running preview ...
+astro  preview --host 0.0.0.0 --port 8338 &
+process_id=$!
+echo $!
+# run curl on against the preview and check that it returns a 302 status code and a location header of /nos/login
+echo "Waiting for server to start for 5 seconds, then running curl to test /app/welcome ..."
+sleep 5
+curl -I http://localhost:8338 | grep "HTTP/1.1 200" && result="passed" || result="failed"
+echo ""
+echo $result
+kill $process_id
+# exit based on the result
+if [ "$result" = "passed" ]; then
+  exit 0
+else
+  exit 1
+fi

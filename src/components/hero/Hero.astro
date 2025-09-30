@@ -1,6 +1,8 @@
 ---
+
 import './hero.css';
-import './hero.css';
+import { Trans } from "astro-i18next/components";
+import { t } from "i18next";
 import Boton from '../atoms/Boton.astro';
 ---
 
@@ -10,10 +12,12 @@ import Boton from '../atoms/Boton.astro';
 		<div class="text__content">
 			<h1 class="hero__title color__gradiente">SLU.ad</h1>
 			<p class="hero__text">
-			The most cost effective way for small Andorran businesses to manage their statutory accounts using 
+    <Trans i18nKey="b_hero" ns="">
+			b_hero
 			<span style="color:yellow">AI powered accounting</span>.
+			</Trans>
 			</p>
-			<Boton href="#" texto="Get started for free today (well ... soon  )"/>
+			<Boton href="https://app.slu.ad/app/welcome" texto={t('l_getstartedsoon')}/>
 		</div>
     <a href="https://chatgpt.com/g/g-d8iVx6Nw9-andorra-aicountant" target="_blank">
       <img
@@ -24,7 +28,7 @@ import Boton from '../atoms/Boton.astro';
     	  height="384"
 	    />
       <div id="bubblediv">
-        Click here to ask me anything
+        {t('l_ama')}
       </div>
     </a>
 	</div>

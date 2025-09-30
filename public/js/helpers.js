@@ -1,12 +1,17 @@
 
 
 let messageIndex = 0;
+/*
+ * After updating bubbleContent, run:...
+ cp public/js/helpers.js dist/js/helpers.js ;./P
+*/
 const bubbleContent = ['Click here to ask me anything',
-  'Q3 IGI 2024-10-20',
-  'Q4 & 2H IGI 2025-01-20',
-  'FY2024 accounts prep 2025-06-30',
   '2024 IS filing 2025-07-31',
-
+  '2025 IS payment on account 2025-09-30',
+  'Q4 & 2H IGI 2026-01-31',
+  'FY2025 accounts prep 2026-06-30',
+  'Q2 & 1H IGI 2026-07-31',
+  '2025 IS filing 2026-07-31',
 ];
 
 /**

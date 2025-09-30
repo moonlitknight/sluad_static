@@ -1,4 +1,7 @@
 ---
+
+import { t } from "i18next";
+import { Trans } from "astro-i18next/components";
 import SocialIcons from '../SocialIcons.astro';
 import Title from '../atoms/Title.astro';
 import "./about.css"
@@ -16,14 +19,17 @@ import "./about.css"
 		/>
 
 		<div class="about__content">
-			<Title margin="1rem" contenido="The personal touch" />
+			<Title margin="1rem" contenido={t('t_lisa')} />
 			<p class="about__text">
+			<Trans i18nKey='b_lisa'>
 			With SLU.ad, we aim to allow you to transact digitally with Andorran government departments wherever possible. 
 			However, we recognise that these departments are sometimes easier to deal with in person. 
 			This is why we are delighted to be partnering with one of the premier gestors in the country, Lisa Anne Fowler of L.A. Administraciò. 
 			Lisa is available to assist and represent you whenever you get the dreaded "you need to make an appointment". 
 			<br/>
-			You can contact Lisa directly at <a href="mailto:fowlerlisaanne@gmail.com">fowlerlisaanne@gmail.com</a>
+			You can contact Lisa directly at
+			</Trans>
+			<a href="mailto:fowlerlisaanne@gmail.com">fowlerlisaanne@gmail.com</a>
 			<br/>
 			</p>
 			<SocialIcons width="0" height="0"/>
