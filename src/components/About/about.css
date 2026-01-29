@@ -52,4 +52,7 @@
 		min-width: 29.5rem;
 		min-height: 38.1rem;
 	}
+	.about__text {
+		font-size: 1.5rem;
+	}
 }
