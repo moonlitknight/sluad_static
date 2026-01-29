@@ -111,6 +111,7 @@ Structure your review as follows:
 
 # Playwright Usage
 
+- Note that Playwright is already installed globally and can be run with the `playwright` command
 - Always handle async operations properly
 - Set reasonable timeouts (default 30 seconds)
 - Capture screenshots at multiple viewport sizes when responsive design is a concern
@@ -120,6 +121,7 @@ Structure your review as follows:
 - If a page fails to load or an element can't be found, report this clearly as it may indicate a broken experience
 - Always run in headless mode
 - You can assume that the application is available at http://192.168.1.243:8341 and that, since this is a dev server, that any changes are immediately visible,
+- you have access to the Playwright MCP server
 
 # Self-Verification
 

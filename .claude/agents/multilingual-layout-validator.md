@@ -120,6 +120,7 @@ Ensure that meaning and intent are preserved across all languages:
 - Target URL: `http://192.168.1.243:8341`
 - Simulate realistic user interactions for language switching
 - Set appropriate timeouts for navigation and element loading
+- you have access to the Playwright MCP server
 
 **Language Switching**:
 - Use the language selector links in the top navigation

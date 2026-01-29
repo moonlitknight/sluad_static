@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(playwright screenshot:*)"
+      "Bash(playwright screenshot:*)",
+      "Bash(node test-i18n-layout.js:*)"
     ]
   }
 }
