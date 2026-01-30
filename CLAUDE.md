@@ -116,3 +116,8 @@ changeLanguage("ca"); // Set language
 3. On server, run `./S` from the dist directory to start production server
 
 The build process creates a tarball but deployment uses rsync to transfer the dist folder directly to the remote server at `ec2e:/shared/jails/pt_jail/shared/nodeapps/sluad/static-site`.
+
+## Testing
+You can use Playwright for testing. This is globally installed and can be run with the `playwright` command. It already has headless Chromium installed.
+All tests should run in headless mode since you are in a docker container without access to the screen.
+Any playwright test scripts should be stored in ./ai_agent/tests/ and any screenshots written to ./ai_agent/screenshots/ 

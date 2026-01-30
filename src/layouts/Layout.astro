@@ -1,15 +1,21 @@
 ---
 import "../styles/global.css"
+import { localizePath } from "astro-i18next";
+import i18next from "i18next";
+
 interface Props {
 	title: string;
 }
 const { title } = Astro.props;
 import Header from '../components/header/Header.astro';
 import { mainMenu } from '../components/data/menuData.js';
+
+// Get the current language from i18next
+const currentLang = i18next.language || 'ca';
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang={currentLang}>
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="description" content="Astro description" />
