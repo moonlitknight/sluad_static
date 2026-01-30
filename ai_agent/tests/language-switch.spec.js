@@ -1,11 +1,5 @@
 import { test, expect } from '@playwright/test';
 
-test.use({
-  launchOptions: {
-    args: ['--no-sandbox', '--disable-setuid-sandbox'],
-  },
-});
-
 test('clicking "en" loads the English page', async ({ page }) => {
   await page.goto('http://192.168.1.243:8341/', { waitUntil: 'networkidle' });
   await page.screenshot({ path: 'ai_agent/screenshots/before-en-click.png', fullPage: true });

@@ -120,4 +120,4 @@ The build process creates a tarball but deployment uses rsync to transfer the di
 ## Testing
 You can use Playwright for testing. This is globally installed and can be run with the `playwright` command. It already has headless Chromium installed.
 All tests should run in headless mode since you are in a docker container without access to the screen.
-Any playwright test scripts should be stored in ./ai_agent/tests/ and any screenshots written to ./ai_agent/screenshots/ 
+Any playwright test scripts should be stored in ./ai_agent/tests/ and any screenshots written to ./ai_agent/screenshots/ and any test results to ./ai-agent/test-results 
